@@ -104,11 +104,15 @@ To build the tests as well, add `libgtest-dev` and configure with
 
 ## 2. Get the sources
 
-Clone the repositories side by side. Leave out the optional ones you do not
-want.
+Clone this repository as the workspace, then clone the components into it.
+Its `AGENTS.md` then covers every component for a coding agent working
+anywhere in the tree, and its `.gitignore` keeps the components and build
+directories out of its own status. Leave out the optional components you do
+not want.
 
 ```shell
-mkdir -p ~/cutefish && cd ~/cutefish
+git clone https://github.com/cutefishos/cutefish.git ~/cutefish
+cd ~/cutefish
 for repo in cutefish-toolkit cutefish-framework cutefish-core cutefish-compositor \
     filemanager icons wallpapers settings terminal xdg-desktop-portal-cutefish \
     cutefish-dm qt-plugins text-editor video-player calendar calculator clock \
@@ -259,12 +263,13 @@ To go back, run the same commands with the names swapped.
 
 ## Updating
 
-Pull every repository, fetch Skia and PDFium again in case their pinned
+Pull the workspace and every component, fetch Skia and PDFium again in case their pinned
 revisions changed, and run the loop in step 3 again, along with the Cargo build of
 cutefish-computer-use if you have it:
 
 ```shell
 cd ~/cutefish
+git pull --ff-only
 for repo in */; do [ -d "$repo/.git" ] && git -C "$repo" pull --ff-only; done
 cutefish-toolkit/scripts/fetch-skia.sh
 cutefish-framework/scripts/fetch-pdfium.sh
