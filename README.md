@@ -22,6 +22,7 @@ The documentation lives in [`docs/`](docs/README.md) and is published at [cutefi
 ## Feedback & Contributing
 
 - **Source code**: All public repositories live under [github.com/cutefishos](https://github.com/cutefishos).
+- **Official sources**: Cutefish is published only through [cutefish.org](https://cutefish.org), [github.com/cutefishos](https://github.com/cutefishos), [download.cutefish.org](https://download.cutefish.org/) and [@cutefishos](https://x.com/cutefishos) on X. Any other website, repository or account using the Cutefish or CutefishOS name is not run by this project.
 - **Issues & feedback**: Open an issue in this repository for general questions, feedback or cross-component bugs, or in the specific component repository.
 - **Translations**: See [docs/translating.md](docs/translating.md).
 - **Support the project**: [GitHub Sponsors](https://github.com/sponsors/cutefishos).
