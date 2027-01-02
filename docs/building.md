@@ -74,7 +74,7 @@ sudo apt install git cmake ninja-build pkg-config clang python3 gettext curl min
     libegl-dev libgles-dev libgbm-dev libdrm-dev \
     libxkbcommon-dev libinput-dev libseat-dev libudev-dev libsystemd-dev libpam0g-dev \
     libfontconfig-dev libfreetype-dev libharfbuzz-dev libicu-dev libexpat1-dev \
-    libpng-dev libjpeg-dev zlib1g-dev libwebp-dev libtiff-dev libheif-dev libjxl-dev \
+    libpng-dev libjpeg-dev zlib1g-dev libwebp-dev libtiff-dev libheif-dev libjxl-dev libsquashfs-dev \
     liblcms2-dev libopenjp2-7-dev libhwy-dev libabsl-dev \
     libpipewire-0.3-dev libspa-0.2-dev \
     libavcodec-dev libavformat-dev libavutil-dev libswscale-dev libva-dev \
@@ -213,7 +213,7 @@ the `libxcb-*` build dependencies, configure it with
 
 ```shell
 sudo apt install accountsservice polkitd gsettings-desktop-schemas xdg-user-dirs locales \
-    network-manager bluez upower power-profiles-daemon udisks2 fuse3 \
+    network-manager bluez upower power-profiles-daemon udisks2 fuse3 libfuse2t64 \
     pipewire pipewire-pulse wireplumber gnome-keyring libpam-gnome-keyring \
     xdg-desktop-portal xwayland adwaita-icon-theme
 ```
@@ -298,7 +298,7 @@ provides each module below; on Fedora, `sudo dnf install
 
 | Components | pkg-config modules |
 |---|---|
-| All | `wayland-client` (>= 1.23), `wayland-server`, `wayland-egl`, `wayland-scanner`, `wayland-protocols` (>= 1.39), `egl`, `glesv2`, `xkbcommon`, `libsystemd`, `fontconfig`, `freetype2`, `harfbuzz`, `icu-uc`, `icu-i18n`, `expat`, `libpng`, `libjpeg`, `zlib`, `libwebp`, `libtiff-4`, `libheif`, `libjxl`, `libjxl_threads` |
+| All | `wayland-client` (>= 1.23), `wayland-server`, `wayland-egl`, `wayland-scanner`, `wayland-protocols` (>= 1.39), `egl`, `glesv2`, `xkbcommon`, `libsystemd`, `fontconfig`, `freetype2`, `harfbuzz`, `icu-uc`, `icu-i18n`, `expat`, `libpng`, `libjpeg`, `zlib`, `libwebp`, `libtiff-4`, `libheif`, `libjxl`, `libjxl_threads`, `libsquashfs1` |
 | cutefish-framework | `libpipewire-0.3` (>= 0.3.65), `libspa-0.2`, `harfbuzz-subset`, `lcms2`, `libopenjp2`, `libhwy`, `absl_flat_hash_set`, `absl_inlined_vector`, `absl_cleanup` |
 | cutefish-core | `gbm`, `libdrm`, `libavcodec`, `libavformat`, `libavutil`, `libswscale`, `libva` |
 | cutefish-compositor | `gbm`, `libdrm`, `libinput`, `libseat`, `libudev`, `xcb`, `xcb-composite`, `xcb-xfixes`, `xcb-shape`, `xcb-sync`; the PAM library |
